@@ -1,0 +1,14 @@
+# Saved model fits (large, rebuilt by script 01)
+output/
+
+# Compiled Stan programs
+*.exe
+stan/logistic_growth
+stan/gompertz_growth
+stan/richards_growth
+
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+Rplots.pdf
